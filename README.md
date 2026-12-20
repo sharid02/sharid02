@@ -17,7 +17,7 @@
 
 ```python
 researcher = {
-    "name"     : "Md Sharid Kayes Dipu",
+    "name"     : "Md Sharid Kayes",
     "degree"   : "MSc @ Huaiyin Institute of Technology (2023–present)",
     "thesis"   : "Road Pothole & Object Detection",
     "focus"    : ["Computer Vision", "Deep Learning", "Intelligent Transportation"],
